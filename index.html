@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/dist/css/style.min.css" />
+    <title>U2-W3-D3</title>
+  </head>
+  <body>
+    <!-- VEDERE COME COLLEGARE LA PAROLA RICERCATA AL LIBRO IN MODO TALE CHE FUNZIONI PROPRIO COME UNA RICERCA -->
+    <!-- NAVABAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light mb-3 sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img
+            height="40"
+            src="https://images.unsplash.com/photo-1532012197267-da84d127e765?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item active">
+              <a class="nav-link" href="#">Home <span class="visually-hidden-focusable">(current)</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#week-deal">Affari della Settimana</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#welcome-october">Le nostre scelte da brividi</a>
+            </li>
+          </ul>
+          <form class="d-flex my-2 my-lg-0" role="search">
+            <input class="form-control me-2" type="search" placeholder="Cerca il tuo libro" aria-label="Search" />
+            <button class="btn btn-outline-danger my-2 my-sm-0" type="submit">Cerca</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- MAIN -->
+    <main>
+      <section class="container">
+        <div class="row" id="row-Libri">
+          <!-- LA CREAZIONE DELLE COLONNE E DELLE CARDE PER I LIBRI E' GESTITA LATO JS -->
+        </div>
+      </section>
+    </main>
+    <script src="./bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/script/script.js"></script>
+  </body>
+</html>
